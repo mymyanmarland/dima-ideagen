@@ -1,0 +1,16 @@
+{
+  "ts": 1771444907,
+  "lastChecks": {
+    "internet": 1771444907,
+    "wife_reply_check": 1771444907
+  },
+  "status": {
+    "internet": "ok",
+    "wifeReplies": "no-new-reply-found",
+    "updatedAt": 1771444907
+  },
+  "results": {
+    "internet": "PING OK",
+    "wife_reply_check": "no sessions found for 1873377546"
+  }
+}
